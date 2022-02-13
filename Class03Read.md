@@ -1,0 +1,2 @@
+Help desk is a way for companies to support their customers regarding technical issues they may encounter while using company's products.
+Help desk people should be technically proficient and be able to interface with customers on personal, and technical level. They also should understand how to re-direct questions to various departments within their IT support infrastructure. Help desk personnel should be trained in communication (soft skills), and technical (hard) skills 
