@@ -1,3 +1,4 @@
+Summary and the key takeaways from the following article:
 [How to Troubleshoot – CompTIA A+ 220-902 – 5.5](https://www.professormesser.com/free-a-plus-training/220-902/how-to-troubleshoot/)
 
 ask them a lot of questions to get a lot of details  document symptoms
