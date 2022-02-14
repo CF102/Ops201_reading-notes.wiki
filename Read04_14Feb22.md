@@ -32,4 +32,4 @@ Once a theory was identified as such that can actually solves the problem, then 
 * create a formal database
 * list/describe the issue and solution 
 
-
+The topic of this article is important to understand and follow in order to be successful as an IT professional  
