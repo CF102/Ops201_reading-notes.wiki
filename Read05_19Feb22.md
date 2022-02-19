@@ -42,8 +42,8 @@ NEW VOCABULARY:
 ### Why this topic matters and how it relates to what we are studying this week?
 Computers, computer networks, and servers need to communicate to share information; open ports and SMB Protocol exist to enable this communication; open ports can be security risk when the service listening to the port is misconfigured, unpatched, vulnerable to exploits, or has poor network security rules. 
 
-### Article sources from:
-From UpGuard---[What is an SMB Port? A Detailed Description of Ports 445 + 139](https://www.upguard.com/blog/smb-port)
+### Article source:
+UpGuard---[What is an SMB Port? A Detailed Description of Ports 445 + 139](https://www.upguard.com/blog/smb-port)
 
 
 
