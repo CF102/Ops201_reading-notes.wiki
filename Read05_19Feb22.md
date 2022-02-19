@@ -38,6 +38,7 @@ NEW VOCABULARY:
 1. _Server Message Block Protocol_ (SMB Protocol) - a client-server communication protocol
 2. _Protocol dialects_
 3. _Open port_ on a computer or server is necessary to communicate with other systems
+4. _Wormable ports_, like the one that the SMB protocol uses, are the most dangerous open ports but they are open by default in some operating systems
 
 
 
