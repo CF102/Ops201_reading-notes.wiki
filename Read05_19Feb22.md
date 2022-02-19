@@ -35,9 +35,9 @@ The SMB protocol was created in the 1980s by IBM and has spawned multiple dialec
 * Use MAC Address Filtering to prevent unknown systems from accessing your network
 
 NEW VOCABULARY:
-1. Server Message Block Protocol (SMB Protocol) - a client-server communication protocol
-2. Protocol Dialects
-3. Open port on a computer or server is necessary to communicate with other systems
+1. _Server Message Block Protocol_ (SMB Protocol) - a client-server communication protocol
+2. _Protocol dialects_
+3. _Open port_ on a computer or server is necessary to communicate with other systems
 
 
 
