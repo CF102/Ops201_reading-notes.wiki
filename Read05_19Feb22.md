@@ -1,4 +1,5 @@
 [What is an SMB Port? A Detailed Description of Ports 445 + 139](https://www.upguard.com/blog/smb-port)
+### **Key takeaways:**
 
 The **Server Message Block Protocol** (SMB Protocol) is a client-server communication protocol used for sharing access to files, printers, serial ports, and data on a network. It can also carry transaction protocols for authenticated inter-process communication.
 In short, _the SMB protocol is a way for computers to talk to each other.
@@ -38,6 +39,11 @@ NEW VOCABULARY:
 2. _Protocol dialects_
 3. _Open port_ on a computer or server is necessary to communicate with other systems
 4. _Wormable ports_, like the one that the SMB protocol uses, are the most dangerous open ports but they are open by default in some operating systems
+### Why this topic matters and how it relates to what we are studying this week?
+Computers, computer networks, and servers need to communicate to share information; open ports and SMB Protocol exist to enable this communication; open ports can be security risk when the service listening to the port is misconfigured, unpatched, vulnerable to exploits, or has poor network security rules. 
+
+### Article sources from:
+From UpGuard---[What is an SMB Port? A Detailed Description of Ports 445 + 139](https://www.upguard.com/blog/smb-port)
 
 
 
