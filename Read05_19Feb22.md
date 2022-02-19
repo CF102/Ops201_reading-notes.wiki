@@ -24,6 +24,7 @@ The SMB protocol was created in the 1980s by IBM and has spawned multiple dialec
 * Open ports are necessary to communicate across the Internet. However, an open port can become a security risk when the service listening to the port is misconfigured, unpatched, vulnerable to exploits, or has poor network security rules
 * While port 139 and 445 aren't inherently dangerous, there are known issues with exposing these ports to the Internet. You can check if a port is open by using the **netstat** command
 * Early versions of the SMB protocol were exploited during the WannaCry ransomware attack through a zero-day exploit called EternalBlue
+* An infected computer will search its Windows network for devices accepting traffic on TCP ports 135-139 or 445 indicating the system is configured to run SMB
 ### How to Keep Ports 139 and 445 Secure
 * Avoid Exposing SMB Ports 135-139 and 445
 * ‍Keep your systems up-to-date to avoid exploits of known vulnerabilities
