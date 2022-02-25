@@ -12,5 +12,4 @@ Windows Defender Security Center includes the following five sections which give
 5. Settings
 
 Additional useful info:
-### What is Event Viewer and How to Use it in Windows 10
-https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/
+[What is Event Viewer and How to Use it in Windows 10](https://www.faqforge.com/windows/windows-10/what-is-event-viewer-and-how-to-use-it-in-windows-10/)
